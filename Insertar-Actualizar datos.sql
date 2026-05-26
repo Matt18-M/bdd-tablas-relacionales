@@ -30,3 +30,23 @@ UPDATE libros SET precio = 38.50 WHERE codigo = 'L002';
 UPDATE libros SET precio = 42.75 WHERE codigo = 'L003';  
 UPDATE libros SET precio = 35.90 WHERE codigo = 'L004';  
 UPDATE libros SET precio = 52.99 WHERE codigo = 'L005';
+
+--inserts datos adicionales
+--libros
+INSERT INTO libros (codigo, titulo, pagina) VALUES
+('L006', 'La chica del tren', 400),
+('L007', 'Verity', 350);
+
+--autores
+INSERT INTO autores (id, nombre, pais) VALUES
+(4, 'Paula Hawkins', 'Reino Unido'),
+(5, 'Colleen Hoover', 'Estados Unidos');
+
+--relacion entre tablas
+INSERT INTO libro_autor (la_libro_codigo_fk, la_autor_id_fk, anio_publicacion) VALUES
+('L005', 4, 2021),
+('L006', 5, 2023);
+
+--update precios
+UPDATE libros SET precio = 28.99 WHERE codigo = 'L006';
+UPDATE libros SET precio = 24.99 WHERE codigo = 'L007';
